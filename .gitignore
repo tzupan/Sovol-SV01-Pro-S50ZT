@@ -171,3 +171,38 @@ __pycache__
 # Simulation / Native
 eeprom.dat
 imgui.ini
+
+# S50ZT - Local development environments
+/.venv/
+/venv/
+/platformio-core/
+/platformio-venv/
+
+# S50ZT - Private backups and local printer data
+/backups/
+/private/
+/private-backups/
+/firmware-transfer/
+/custom-firmware/
+/reference-firmware/
+/logs/
+/*.gcode
+/*EEPROM*
+
+# S50ZT - Generated release artifacts
+/*.bin
+/*.elf
+/*.bundle
+/*.tar.gz
+/*.zip
+/*.log
+
+# S50ZT - Credentials and private keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519

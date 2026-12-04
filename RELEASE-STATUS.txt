@@ -1,0 +1,20 @@
+Firmware: V1.2.0-S50ZT.1
+Printer: Sovol SV01 Pro
+Base: Sovol V1.2.0 / Marlin 2.0.9.2
+Target: STM32F103RET6_creality
+EEPROM: V85
+
+Compilation: SUCCESS
+Hardware verification: PENDING
+EEPROM compatibility: PENDING
+OctoPrint integration testing: PENDING
+Touchscreen testing: PENDING
+Installation: NOT PERFORMED
+
+Release status: DEVELOPMENT BUILD
+Not approved for public installation.
+
+Future distribution:
+Public GitHub repository after validation.
+Preserve upstream copyright and license.
+Exclude private backups and printer-specific settings.
