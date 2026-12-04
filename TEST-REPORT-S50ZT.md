@@ -112,6 +112,6 @@ tested Sovol SV01 Pro printer.
 
 These results support preparation of a hardware-tested
 release, subject to the documented validation limitations
-and final distribution approval.
+and the documented limitations of this public pre-release. Distribution approval was granted on 2026-12-04.
 
 This is an unofficial community firmware modification.

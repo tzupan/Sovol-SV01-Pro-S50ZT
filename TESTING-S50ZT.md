@@ -87,7 +87,7 @@ This specific edge case still requires hardware validation.
 - [ ] Complete OctoPrint integration validation
 - [ ] Complete regression testing
 - [ ] Document all observed limitations
-- [ ] Approve release for distribution
+- [x] Approve release for public pre-release distribution (2026-12-04)
 
 No hardware test is considered successful until its actual
 result has been recorded.

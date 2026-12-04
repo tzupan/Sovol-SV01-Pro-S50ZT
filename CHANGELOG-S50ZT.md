@@ -76,3 +76,15 @@ EEPROM version: V85
 
 See TEST-REPORT-S50ZT.md for the validation scope and
 remaining limitations.
+
+## 2026-12-04 - Public pre-release approval
+
+- Public pre-release distribution approved.
+- GitHub download integrity independently verified.
+- Release package contents verified: 16/16 files.
+- All nine documented hardware functional tests passed.
+- Git repository recovery successfully tested.
+- Original firmware binary and build tag preserved.
+- No firmware recompilation performed.
+- GitHub designated as the canonical development repository.
+- Existing hardware validation limitations remain applicable.

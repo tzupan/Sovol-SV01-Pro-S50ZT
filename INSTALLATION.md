@@ -145,4 +145,4 @@ compatibility and recovery instructions.
 
 See TEST-REPORT-S50ZT.md and TESTING-S50ZT.md.
 
-Distribution approval remains pending.
+Public pre-release distribution was approved on 2026-12-04. All documented hardware compatibility and testing limitations remain applicable.

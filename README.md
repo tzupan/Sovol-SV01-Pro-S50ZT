@@ -43,7 +43,7 @@ The firmware source and original release tag remain unchanged.
 
 ### Distribution status
 
-Release preparation is in progress.
+Public pre-release distribution was approved on 2026-12-04. The release remains subject to the documented validation limitations.
 
 This is unofficial community firmware. Testing on one printer
 does not establish compatibility with every hardware revision.
@@ -70,7 +70,7 @@ Independent custom firmware development for the Sovol SV01 Pro
 > Extended compatibility, safety and regression testing
 > remain subject to the documented validation limitations.
 >
-> Distribution approval is pending.
+> Public pre-release distribution has been approved by the project maintainer on 2026-12-04.
 
 ## Project objectives
 
@@ -171,3 +171,27 @@ It is not an official Sovol firmware release.
 ## Maintainer
 
 S50ZT Firmware Development
+
+## Public pre-release
+
+Public distribution of V1.2.0-S50ZT.1 was approved
+by the project maintainer on 2026-12-04.
+
+This is an independent community firmware project,
+not an official Sovol firmware release.
+
+The firmware passed nine functional hardware tests
+on the maintainer's Sovol SV01 Pro printer.
+
+The public distribution approval does not establish
+compatibility with every hardware revision and does
+not constitute safety certification.
+
+GitHub is the canonical source repository for
+future development and firmware releases.
+
+See [Release validation](RELEASE-VALIDATION-S50ZT.md)
+for the download integrity verification results.
+
+The original firmware build commit and release tag
+remain unchanged.

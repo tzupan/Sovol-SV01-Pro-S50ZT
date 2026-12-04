@@ -25,7 +25,7 @@ Build commit:
 30b57a8e78b5007f03bc7db81e2b29206eacf97f
 
 Release status: HARDWARE-TESTED RELEASE CANDIDATE
-Distribution approval: PENDING
+Distribution approval: APPROVED FOR PUBLIC PRE-RELEASE
 
 Limitations:
 Physical mainboard and MCU identification not separately confirmed.
@@ -41,3 +41,13 @@ Preserve upstream copyright and GPL license.
 Provide corresponding firmware source code.
 Exclude private backups and printer-specific settings.
 Do not modify the existing firmware tag.
+
+Public distribution approval date: 2026-12-04
+Distribution channel: GitHub Pre-release
+Repository publication: PENDING AT DOCUMENTATION UPDATE
+GitHub download integrity verification: PASS
+Release package contents: 16/16 PASS
+Firmware binary: UNCHANGED
+Original release tag: UNCHANGED
+Independent project: YES
+Official Sovol release: NO
