@@ -361,3 +361,6 @@ extern bool Mode_flag;
 void RTS_AutoBedLevelPage();
 void RTS_MoveAxisHoming();
 void RTS_PauseMoveAxisPage();
+
+// S50ZT MOD-003: Complete host printing on the RTS display.
+void RTS_HostPrintFinished();

@@ -15,8 +15,20 @@ EEPROM version: V85
 - MOD-001: Set printer name to Sovol SV01 Pro.
 - MOD-002: Set firmware version to V1.2.0-S50ZT.1.
 
-### Planned
 - MOD-003: Host print completion using M77 S1.
+  - Preserve ordinary M77 behavior.
+  - Synchronize queued movements before completion.
+  - Protect active and paused SD printing.
+  - Preserve elapsed print duration.
+  - Return the RTS display to its main menu.
+  - Do not clear the command queue or initiate homing.
+  - Do not modify heater targets or EEPROM settings.
+
+### Planned
+
+- Compile and validate the custom firmware.
+- Verify physical mainboard and EEPROM compatibility.
+- Perform hardware and OctoPrint integration tests.
 
 ### Requirements
 

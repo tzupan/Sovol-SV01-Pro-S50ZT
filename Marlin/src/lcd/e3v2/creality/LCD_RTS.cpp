@@ -2889,4 +2889,44 @@ void RTS_MoveAxisHoming()
   rtscheck.RTS_SndData(10*current_position[Y_AXIS], AXIS_Y_COORD_VP);
   rtscheck.RTS_SndData(10*current_position[Z_AXIS], AXIS_Z_COORD_VP);
 }
+
+// S50ZT MOD-003:
+// Return to the main menu after successful host printing.
+// Preserve SD printing, print duration and machine state.
+void RTS_HostPrintFinished()
+{
+  // Never interfere with an active or paused SD job.
+  if (IS_SD_PRINTING() || IS_SD_PAUSED() || IS_SD_FILE_OPEN())
+    return;
+
+  // Do not interrupt another pending touchscreen operation.
+  if (waitway != 0)
+    return;
+
+  // Reset display-only progress and remaining time.
+  Percentrecord = 0;
+  remain_time = 0;
+
+  rtscheck.RTS_SndData(0, PRINT_PROCESS_ICON_VP);
+  delay(2);
+  rtscheck.RTS_SndData(0, PRINT_PROCESS_VP);
+  delay(2);
+  rtscheck.RTS_SndData(0, PRINT_TIME_HOUR_VP);
+  delay(2);
+  rtscheck.RTS_SndData(0, PRINT_TIME_MIN_VP);
+  delay(2);
+  rtscheck.RTS_SndData(0, PRINT_SURPLUS_TIME_HOUR_VP);
+  delay(2);
+  rtscheck.RTS_SndData(0, PRINT_SURPLUS_TIME_MIN_VP);
+  delay(2);
+
+  // Keep the internal page state synchronized with DWIN.
+  change_page_number = Mode_flag ? 1 : 56;
+
+  rtscheck.RTS_SndData(
+    ExchangePageBase + change_page_number,
+    ExchangepageAddr
+  );
+}
+
 #endif //RTS_AVAILABLE
