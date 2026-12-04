@@ -11,7 +11,7 @@
 
 ## Source revision
 
-The existing compiled development firmware was produced from:
+The existing hardware-tested firmware was produced from:
 
     30b57a8e78b5007f03bc7db81e2b29206eacf97f
 
@@ -58,7 +58,26 @@ identical dependencies or binary output.
 
 ## Installation
 
-Installation instructions will be finalized after physical
-mainboard identification, recovery preparation and hardware validation.
+Physical functional testing was successfully completed on one
+Sovol SV01 Pro printer on 2026-12-04.
 
-Do not install an unverified development build on a production printer.
+See TEST-REPORT-S50ZT.md for the confirmed results.
+
+Installation instructions and recovery guidance must be
+finalized before distribution.
+
+Verify mainboard, MCU and bootloader compatibility before
+installing firmware on another printer.
+
+
+## Validated binary
+
+    SV01-Pro-V1.2.0-S50ZT.1.bin
+
+Size: 149004 bytes
+
+SHA-256:
+
+    2f4d8bbd95946c95a84b3cc6a85706cfaec3340c8064710993b8dac06655fe82
+
+The original compiled binary is retained without recompilation.

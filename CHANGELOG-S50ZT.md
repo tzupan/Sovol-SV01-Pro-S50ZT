@@ -42,10 +42,10 @@ EEPROM version: V85
 ### Validation
 
 - Compilation: SUCCESS (reference development build).
-- Physical mainboard verification: pending.
-- Hardware testing: pending.
-- EEPROM compatibility testing: pending.
-- Firmware installation: not performed.
+- Physical mainboard verification: not separately confirmed.
+- Hardware functional testing: 9/9 PASS.
+- EEPROM settings preservation: PASS on the tested printer.
+- Firmware installation: SUCCESS.
 
 
 ### Repository and documentation
@@ -56,4 +56,23 @@ EEPROM version: V85
 - Original GPL license and upstream README preserved.
 - Build environment information recorded.
 - Hardware validation checklist added.
-- Firmware installation remains pending.
+- Firmware installation and physical functional testing completed.
+
+
+### Physical validation - 2026-12-04
+
+- Successfully installed on a physical Sovol SV01 Pro.
+- All nine reported functional tests passed.
+- Existing EEPROM settings preserved.
+- OctoPrint and SD card printing confirmed.
+- Touchscreen operation confirmed.
+- PAUSE, RESUME and CANCEL confirmed.
+- Automatic touchscreen main menu return after OctoPrint
+  print completion confirmed.
+- Installed firmware transfer binary confirmed by the tester.
+- Archived and transfer binaries have identical SHA-256 checksums.
+- No firmware source changes or recompilation performed.
+- Original firmware tag retained.
+
+See TEST-REPORT-S50ZT.md for the validation scope and
+remaining limitations.

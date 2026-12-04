@@ -5,16 +5,39 @@ Target: STM32F103RET6_creality
 EEPROM: V85
 
 Compilation: SUCCESS
-Hardware verification: PENDING
-EEPROM compatibility: PENDING
-OctoPrint integration testing: PENDING
-Touchscreen testing: PENDING
-Installation: NOT PERFORMED
+Installation: SUCCESS (tester confirmed)
+Hardware functional testing: 9/9 PASS
+EEPROM settings preservation: PASS
+OctoPrint printing: PASS
+SD card printing: PASS
+Touchscreen operation: PASS
+OctoPrint completion main menu return: PASS
+Validation date: 2026-12-04
+Validation scope: One physical Sovol SV01 Pro printer
 
-Release status: DEVELOPMENT BUILD
-Not approved for public installation.
+Binary: SV01-Pro-V1.2.0-S50ZT.1.bin
+Binary size: 149004 bytes
+Binary SHA256: 2f4d8bbd95946c95a84b3cc6a85706cfaec3340c8064710993b8dac06655fe82
+Installed binary identity: CONFIRMED BY TESTER
+Firmware readback comparison: NOT PERFORMED
 
-Future distribution:
-Public GitHub repository after validation.
-Preserve upstream copyright and license.
+Build commit:
+30b57a8e78b5007f03bc7db81e2b29206eacf97f
+
+Release status: HARDWARE-TESTED RELEASE CANDIDATE
+Distribution approval: PENDING
+
+Limitations:
+Physical mainboard and MCU identification not separately confirmed.
+Extended safety and regression testing not completed.
+Independent reproducible compilation not validated.
+Original firmware rollback not independently tested.
+Compatibility with other hardware revisions not established.
+
+See TEST-REPORT-S50ZT.md and TESTING-S50ZT.md.
+
+Distribution requirements:
+Preserve upstream copyright and GPL license.
+Provide corresponding firmware source code.
 Exclude private backups and printer-specific settings.
+Do not modify the existing firmware tag.

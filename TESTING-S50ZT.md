@@ -2,7 +2,7 @@
 
 ## V1.2.0-S50ZT.1
 
-Status: DEVELOPMENT BUILD
+Status: HARDWARE-TESTED RELEASE CANDIDATE
 
 ### Completed checks
 
@@ -28,18 +28,18 @@ Status: DEVELOPMENT BUILD
 
 - [ ] Verify successful startup
 - [ ] Verify firmware identification using M115
-- [ ] Verify EEPROM settings without resetting them
+- [x] Verify EEPROM settings without resetting them
 - [ ] Verify temperature sensor readings
 - [ ] Verify emergency stop operation
 - [ ] Verify endstop status
 - [ ] Verify safe homing
-- [ ] Verify controlled axis movement
+- [x] Verify controlled axis movement
 - [ ] Verify heater control and safety protections
 - [ ] Verify fan operation
 
 ### Original printer functionality
 
-- [ ] Verify SD card printing
+- [x] Verify SD card printing
 - [ ] Verify SD print pause and resume
 - [ ] Verify SD print cancellation
 - [ ] Verify touchscreen STOP operation
@@ -54,13 +54,13 @@ Status: DEVELOPMENT BUILD
 - [ ] Verify host print start
 - [ ] Verify host print pause and resume
 - [ ] Verify host print cancellation
-- [ ] Verify successful host print completion
+- [x] Verify successful host print completion
 
 ### MOD-003: M77 S1
 
 - [ ] Verify queued movement synchronization
 - [ ] Verify elapsed print duration preservation
-- [ ] Verify return to the RTS main menu
+- [x] Verify return to the RTS main menu
 - [ ] Verify display progress reset
 - [ ] Verify remaining time display reset
 - [ ] Verify active SD print protection
@@ -78,7 +78,7 @@ Status: DEVELOPMENT BUILD
 
 When waitway is nonzero, the print timer may stop while the
 RTS display does not return to its main menu.
-This behavior requires hardware validation.
+This specific edge case still requires hardware validation.
 
 ### Release approval
 
@@ -91,3 +91,16 @@ This behavior requires hardware validation.
 
 No hardware test is considered successful until its actual
 result has been recorded.
+
+
+## Physical validation results - 2026-12-04
+
+All nine reported functional tests passed on one physical
+Sovol SV01 Pro printer.
+
+See TEST-REPORT-S50ZT.md for the complete confirmed results,
+binary identification and validation limitations.
+
+Unchecked items remain unverified as separate test cases.
+Successful functional testing does not imply completion of
+all safety, regression or hardware compatibility tests.

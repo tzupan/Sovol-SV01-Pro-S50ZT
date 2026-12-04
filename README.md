@@ -1,20 +1,76 @@
 # Sovol SV01 Pro - S50ZT Custom Firmware
 
+
+## Current release status
+
+**V1.2.0-S50ZT.1 - Hardware-tested release candidate**
+
+Physical functional testing completed on 2026-12-04.
+
+All nine reported functional tests passed on one physical
+Sovol SV01 Pro printer, including:
+
+- Printer and firmware identification.
+- Preservation of existing EEPROM settings.
+- Touchscreen operation.
+- Hotend and heated bed operation.
+- Movement of all printer axes.
+- OctoPrint and SD card printing.
+- PAUSE, RESUME and CANCEL.
+- Automatic touchscreen main menu return after OctoPrint
+  print completion.
+
+The tester confirmed installation of the original firmware
+transfer binary.
+
+The firmware source and original release tag remain unchanged.
+
+### Validation documentation
+
+- [Physical validation report](TEST-REPORT-S50ZT.md)
+- [Detailed testing checklist](TESTING-S50ZT.md)
+- [Release status](RELEASE-STATUS.txt)
+- [Changelog](CHANGELOG-S50ZT.md)
+- [Build instructions](BUILD-S50ZT.md)
+
+### Firmware identification
+
+- Version: V1.2.0-S50ZT.1
+- Base: Sovol V1.2.0 / Marlin 2.0.9.2
+- Target: STM32F103RET6_creality
+- EEPROM: V85
+- Build commit: 30b57a8e78b5007f03bc7db81e2b29206eacf97f
+
+### Distribution status
+
+Release preparation is in progress.
+
+This is unofficial community firmware. Testing on one printer
+does not establish compatibility with every hardware revision.
+
+Extended safety, regression and recovery testing remains
+subject to the documented validation limitations.
+
+
+---
+
+
 Independent custom firmware development for the Sovol SV01 Pro
 3D printer, based on the original Sovol firmware and Marlin 2.0.9.2.
 
-## Current development version
+## Current firmware version
 
 **V1.2.0-S50ZT.1**
 
-> **WARNING: DEVELOPMENT BUILD**
+> **HARDWARE-TESTED RELEASE CANDIDATE**
 >
-> Compilation has completed successfully.
-> Physical hardware compatibility, EEPROM compatibility,
-> touchscreen operation and OctoPrint integration have not
-> yet been validated.
+> Compilation and nine reported physical functional tests
+> completed successfully on one Sovol SV01 Pro printer.
 >
-> This firmware is not approved for public installation.
+> Extended compatibility, safety and regression testing
+> remain subject to the documented validation limitations.
+>
+> Distribution approval is pending.
 
 ## Project objectives
 
@@ -63,9 +119,15 @@ Ordinary M77 behavior is intended to remain unchanged.
 This extension does not replace slicer end G-code, heater shutdown
 commands or normal printer safety mechanisms.
 
-Hardware validation remains pending.
+The expected main menu return was confirmed on physical hardware.
+Individual regression and edge-case tests remain unverified.
 
 ## Documentation
+
+- [Installation guide](INSTALLATION.md)
+- [Rollback guide](ROLLBACK.md)
+- [OctoPrint integration](OCTOPRINT.md)
+- [Physical validation report](TEST-REPORT-S50ZT.md)
 
 - [Changelog](CHANGELOG-S50ZT.md)
 - [Build instructions](BUILD-S50ZT.md)
