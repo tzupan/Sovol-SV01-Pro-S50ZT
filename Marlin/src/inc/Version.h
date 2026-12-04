@@ -25,7 +25,7 @@
  * Release version. Leave the Marlin version or apply a custom scheme.
  */
 #ifndef SHORT_BUILD_VERSION
-  #define SHORT_BUILD_VERSION "V1.2.0"
+  #define SHORT_BUILD_VERSION "V1.2.0-S50ZT.1" // S50ZT: Custom firmware revision 1.
 #endif
 /**
  * Verbose version identifier containing a unique identifier, such as the
