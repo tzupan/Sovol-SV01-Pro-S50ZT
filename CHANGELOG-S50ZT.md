@@ -12,11 +12,10 @@ EEPROM version: V85
 ### Implemented
 
 - FIX-001: Correct WString.h filename for Linux.
+- MOD-001: Set printer name to Sovol SV01 Pro.
+- MOD-002: Set firmware version to V1.2.0-S50ZT.1.
 
 ### Planned
-
-- MOD-001: Correct printer identification.
-- MOD-002: Custom firmware version identification.
 - MOD-003: Host print completion using M77 S1.
 
 ### Requirements
